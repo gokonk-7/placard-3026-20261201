@@ -1,8 +1,9 @@
 # Placard from 3026
 
-![Competition](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae.svg)
-![Rank](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/gokonk-7/placard-3026-20261201/rank.svg)
-![Reward](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/gokonk-7/placard-3026-20261201/reward.svg)
+[![make.fun · u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
+[![rank](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/gokonk-7/placard-3026-20261201/rank.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/leaderboard)
+[![reward](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/gokonk-7/placard-3026-20261201/reward.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
+
 
 Entry for the make.fun bounty [Placard from 3026: Explain a 2026 Household Object to Future Archaeologists](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae).
 
@@ -14,3 +15,7 @@ Entry for the make.fun bounty [Placard from 3026: Explain a 2026 Household Objec
 python3 main.py
 cat /output/entry.txt
 ```
+
+---
+
+Built for [make.fun](https://make.fun/?ref=sqj6a0rx).
